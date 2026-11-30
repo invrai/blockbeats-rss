@@ -5,7 +5,7 @@
     <link>https://www.theblockbeats.info/</link>
     <description>律动BlockBeats是华语区最具影响力的Web3和AI媒体之一。我们通过AI、预测市场和链上资金动向，让新闻更早地出现在BlockBeats上。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 29 Nov 2026 18:33:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 01:08:28 +0000</lastBuildDate>
     <generator>blockbeats-rss</generator>
     <item>
       <title>「AI股神」最新观点：看好Anthropic成为全球最赚钱公司，预计「天外黄金」将冲击金价</title>
@@ -113,6 +113,13 @@
       <pubDate>Sat, 28 Nov 2026 14:04:28 +0000</pubDate>
     </item>
     <item>
+      <title>全球网络「支柱性加密算法被AI攻破」传闻引发舆论恐慌，马斯克称「确有耳闻」</title>
+      <link>https://www.theblockbeats.info/flash/379890</link>
+      <guid isPermaLink="true">https://www.theblockbeats.info/flash/379890</guid>
+      <description>&lt;p&gt;BlockBeats 消息，11 月 30 日，近日多家外媒报道，理论计算机科学家斯科特·阿伦森表示，从多个可靠渠道获悉的「确凿传闻」显示，主流前沿 AI 实验室手中很可能已握有密码学领域的重大成果。此外，Anthropic 软件工程师 SteveWeis 当地时间周日发布一个网址，该网站介绍，其成立目的是审查密码分析领域的重大进展，并协助应对相关事件。舆论走向恐慌后，Weis 发文澄清称，这是一个独立的密码学审查组织，不是 Anthropic 的附属机构。&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;目前，来自斯坦福大学、麻省理工学院、约翰斯·霍普金斯大学等机构的 21 名密码学研究人员成立独立密码学事件审查小组（CIRG），负责评估密码破解研究进展，并就漏洞披露、受影响机构通知及应对方案提供建议。&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;针对这一的传闻，&lt;strong&gt;马斯克回复称，从好几个人那里听说过这件事，但并未提供更多细节。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;RSA-2048（2048 位密钥长度的 RSA）目前仍在公钥密码学和电子商务相关场景中被广泛使用，是实际部署中最常见的 RSA 密钥长度之一。&lt;strong&gt;若该算法被 AI 攻破，攻击者可能伪造 RSA 签名的证书、软件更新、JWT 等，导致中间人攻击、假网站、恶意软件更新被接受。&lt;/strong&gt;很多网站的证书链仍依赖 RSA 签名，短期内会造成大规模信任危机。&lt;strong&gt;届时，银行、政府、企业会紧急迁移证书和密钥；部分依赖 RSA 的旧系统可能临时瘫痪或被攻击；软件更新和身份验证系统需要快速切换。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;不过，加密主流的椭圆曲线密码不受影响。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.theblockbeats.info/flash/379890" target="_blank" rel="noopener"&gt;查看原文&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;BlockBeats 消息，11 月 30 日，近日多家外媒报道，理论计算机科学家斯科特·阿伦森表示，从多个可靠渠道获悉的「确凿传闻」显示，主流前沿 AI 实验室手中很可能已握有密码学领域的重大成果。此外，Anthropic 软件工程师 SteveWeis 当地时间周日发布一个网址，该网站介绍，其成立目的是审查密码分析领域的重大进展，并协助应对相关事件。舆论走向恐慌后，Weis 发文澄清称，这是一个独立的密码学审查组织，不是 Anthropic 的附属机构。&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;目前，来自斯坦福大学、麻省理工学院、约翰斯·霍普金斯大学等机构的 21 名密码学研究人员成立独立密码学事件审查小组（CIRG），负责评估密码破解研究进展，并就漏洞披露、受影响机构通知及应对方案提供建议。&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;针对这一的传闻，&lt;strong&gt;马斯克回复称，从好几个人那里听说过这件事，但并未提供更多细节。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;RSA-2048（2048 位密钥长度的 RSA）目前仍在公钥密码学和电子商务相关场景中被广泛使用，是实际部署中最常见的 RSA 密钥长度之一。&lt;strong&gt;若该算法被 AI 攻破，攻击者可能伪造 RSA 签名的证书、软件更新、JWT 等，导致中间人攻击、假网站、恶意软件更新被接受。&lt;/strong&gt;很多网站的证书链仍依赖 RSA 签名，短期内会造成大规模信任危机。&lt;strong&gt;届时，银行、政府、企业会紧急迁移证书和密钥；部分依赖 RSA 的旧系统可能临时瘫痪或被攻击；软件更新和身份验证系统需要快速切换。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;不过，加密主流的椭圆曲线密码不受影响。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.theblockbeats.info/flash/379890" target="_blank" rel="noopener"&gt;查看原文&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>创始人高位卖币，VVV隐私叙事遭到质疑</title>
       <link>https://www.theblockbeats.info/news/64233</link>
       <guid isPermaLink="true">https://www.theblockbeats.info/news/64233</guid>
@@ -131,6 +138,13 @@
 &lt;p&gt;Telegram 交流群：&lt;a href="https://t.me/BlockBeats_App" target="_blank"&gt;https://t.me/BlockBeats_App&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Twitter 官方账号：&lt;a href="https://twitter.com/BlockBeatsAsia" target="_blank"&gt;https://twitter.com/BlockBeatsAsia&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.theblockbeats.info/news/64233" target="_blank" rel="noopener"&gt;查看原文&lt;/a&gt;&lt;/p&gt;</content:encoded>
       <pubDate>Thu, 26 Nov 2026 07:46:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>美股周一价格预告：英伟达预计小幅高开，Anthropic或继续反弹</title>
+      <link>https://www.theblockbeats.info/flash/379895</link>
+      <guid isPermaLink="true">https://www.theblockbeats.info/flash/379895</guid>
+      <description>&lt;p&gt;BlockBeats 消息，11 月 30 日，在周末传统市场休市时段，「链上纳斯达克」Trade.xyz 通过永续合约形式实现传统金融无法触及的连续交易与实时价格发现，提前定价周一美股行情。&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Trade.xyz 上热门美股标的较周五盘后多数走强，预计周一盘前将整体小幅高开，周末表现如下：&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;英伟达现报 151.5 美元，美股周五盘后报 150.49 美元；&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Anthropic 现报 93.44 美元，美股周五盘后报 91.88 美元；&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;迈威尔科技（MRVL）现报 144.07 美元，美股周五盘后报 140.54 美元；&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;闪迪（SNDK）现报 89.294 美元，美股周五盘后报 85.36 美元；&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;合并事项快速推进的 SpaceX 现报 133.88 美元，美股周五盘后报 133.59 美元；特斯拉现报 404 美元，美股周五盘后报 400 美元。&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.theblockbeats.info/flash/379895" target="_blank" rel="noopener"&gt;查看原文&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;BlockBeats 消息，11 月 30 日，在周末传统市场休市时段，「链上纳斯达克」Trade.xyz 通过永续合约形式实现传统金融无法触及的连续交易与实时价格发现，提前定价周一美股行情。&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Trade.xyz 上热门美股标的较周五盘后多数走强，预计周一盘前将整体小幅高开，周末表现如下：&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;英伟达现报 151.5 美元，美股周五盘后报 150.49 美元；&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Anthropic 现报 93.44 美元，美股周五盘后报 91.88 美元；&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;迈威尔科技（MRVL）现报 144.07 美元，美股周五盘后报 140.54 美元；&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;闪迪（SNDK）现报 89.294 美元，美股周五盘后报 85.36 美元；&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;合并事项快速推进的 SpaceX 现报 133.88 美元，美股周五盘后报 133.59 美元；特斯拉现报 404 美元，美股周五盘后报 400 美元。&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.theblockbeats.info/flash/379895" target="_blank" rel="noopener"&gt;查看原文&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>何一谈代币化IPO新产品：Binance将扮演承销商角色，遵循IPO企业所在地法律法规</title>
